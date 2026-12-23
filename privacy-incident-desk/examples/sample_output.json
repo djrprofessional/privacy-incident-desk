@@ -1,0 +1,21 @@
+{
+  "gdpr_review": "Article 33(1): urgent notification assessment; do not wait for the clock.",
+  "indicative_72h_marker": {
+    "utc": "2026-01-15T09:00:00+00:00",
+    "hours_remaining": 48.0,
+    "passed": false
+  },
+  "actions": [
+    "Preserve relevant evidence with restricted access; record decisions.",
+    "Assign incident lead and legal/privacy reviewer.",
+    "Security: investigate scope and prioritize safe containment.",
+    "Document breach facts, effects and remediation (Article 33(5)).",
+    "Article 34: assess communication to individuals without undue delay and applicable exceptions."
+  ],
+  "pattern_counts": {
+    "email": 1,
+    "us_ssn_like": 1
+  },
+  "redacted_notes": "Fictional vendor export exposed [EMAIL] and a synthetic identifier [US_SSN_LIKE].",
+  "warning": "Educational triage only. Redaction is incomplete; review before sharing."
+}
